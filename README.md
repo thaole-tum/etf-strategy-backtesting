@@ -1,8 +1,6 @@
 ﻿# ETF Strategy Backtesting & Analytics Platform
 
-A beginner-friendly Python project to **download ETF data**, **compute indicators**, **backtest simple rules-based strategies**, and **analyze performance and risk**.
-
-Built for showcasing practical quant skills when applying to junior quant trader roles.
+A Python project to **download ETF data**, **compute indicators**, **backtest simple rules-based strategies**, and **analyze performance and risk**.
 
 ## Features
 
